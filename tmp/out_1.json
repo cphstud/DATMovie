@@ -1,0 +1,394 @@
+{
+    "page": 1,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/xJ4rwDPcVzqSTxGftOBqYUehSbm.jpg",
+            "genre_ids": [
+                99,
+                10402
+            ],
+            "id": 1426672,
+            "original_language": "da",
+            "original_title": "Christopher - A Beautiful Real Life",
+            "overview": "Pop icon Christopher is on the brink of global stardom, but the birth of his second child challenges his priorities. Is the dream worth the cost?",
+            "popularity": 12.3158,
+            "poster_path": "/vZalS5PKYA5ZA5Z3Hw0Gxw2U1nw.jpg",
+            "release_date": "2025-08-26",
+            "title": "Christopher - A Beautiful Real Life",
+            "video": false,
+            "vote_average": 7.1,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/au7iqEO8bi7CGQO8CheIqOxGdZS.jpg",
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 249397,
+            "original_language": "en",
+            "original_title": "Nymphomaniac: Vol. II",
+            "overview": "The continuation of Joe's sexually dictated life delves into the darker aspects of her adult life and what led to her being in Seligman's care.",
+            "popularity": 11.711,
+            "poster_path": "/iLUNqgNKuWn667kXCKztSxYbT3k.jpg",
+            "release_date": "2013-12-25",
+            "title": "Nymphomaniac: Vol. II",
+            "video": false,
+            "vote_average": 6.713,
+            "vote_count": 3011
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/a85md4CzJASpdrnBVADTtButnWH.jpg",
+            "genre_ids": [
+                16,
+                10751
+            ],
+            "id": 223402,
+            "original_language": "no",
+            "original_title": "Hokus pokus Albert \u00c5berg",
+            "overview": "Albert thinks he is old enough to get a dog, as he's now seven. He tries to convince dad that he's not too young, even if he has an imaginary best friend to help him solve his problems. He gets new hope, when he gets to know a magician. But is magic what's needed to get father's understanding and a dog?",
+            "popularity": 8.8543,
+            "poster_path": "/764PCCy19CeDy1NQEnWyzzeXPL5.jpg",
+            "release_date": "2013-08-23",
+            "title": "Hocus Pocus, Alfie Atkins!",
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/youmOAJwM4XCoHAgeYNXACA7Buc.jpg",
+            "genre_ids": [
+                16,
+                12,
+                35,
+                10751
+            ],
+            "id": 676685,
+            "original_language": "nl",
+            "original_title": "Pandabeer in Afrika",
+            "overview": "A young adventurous panda travels from China to Africa to rescue his best friend, Jielong the Dragon, who has been kidnapped. On his journey, he discovers a strange amazing new world of mountains, deserts and jungles.",
+            "popularity": 8.6359,
+            "poster_path": "/wxpu7svVqA0ALYpofQBPujGelN3.jpg",
+            "release_date": "2024-03-15",
+            "title": "Panda Bear in Africa",
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 72
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xPPBElHCcNQ7H3aXdLptykKxyZ1.jpg",
+            "genre_ids": [
+                18,
+                36
+            ],
+            "id": 1232827,
+            "original_language": "da",
+            "original_title": "Pigen med n\u00e5len",
+            "overview": "Struggling to survive in post-WWI Copenhagen, a newly unemployed and pregnant young woman is taken in by a charismatic elder to help run an underground adoption agency. The two form an unexpected bond, until a sudden discovery changes everything.",
+            "popularity": 7.5824,
+            "poster_path": "/2xkyx8v9G3ePxe1IcFugFQkXHzQ.jpg",
+            "release_date": "2024-09-06",
+            "title": "The Girl with the Needle",
+            "video": false,
+            "vote_average": 7.594,
+            "vote_count": 266
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1UAjYFLLQYOzFd0Ud6YQq2HoubU.jpg",
+            "genre_ids": [
+                18,
+                27,
+                80,
+                53
+            ],
+            "id": 398173,
+            "original_language": "en",
+            "original_title": "The House That Jack Built",
+            "overview": "Failed architect, engineer and vicious murderer Jack narrates the details of some of his most elaborately orchestrated crimes, each of them a towering piece of art that defines his life's work as a serial killer for twelve years.",
+            "popularity": 7.4065,
+            "poster_path": "/bMUGNkPaHOurcBK9g3XpJx3fxuO.jpg",
+            "release_date": "2018-07-05",
+            "title": "The House That Jack Built",
+            "video": false,
+            "vote_average": 7.129,
+            "vote_count": 2914
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/e5lxpaVyazQX723A3svR17WxckP.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 519465,
+            "original_language": "da",
+            "original_title": "Dronningen",
+            "overview": "Anne, a brilliant and dedicated advocacy lawyer specialising in society\u2019s most vulnerable, children and young adults, lives what appears to be the picture-perfect life with her doctor-husband, Peter, and their twin daughters. When her estranged teenage stepson, Gustav, moves in with them, Anne\u2019s escalating desire leads her down a dangerous rabbit hole which, once exposed, unleashes a sequence of events destined to destroy her world.",
+            "popularity": 7.0383,
+            "poster_path": "/dfFVDIgovEfQZn53VRKLV2JQnRJ.jpg",
+            "release_date": "2019-03-27",
+            "title": "Queen of Hearts",
+            "video": false,
+            "vote_average": 6.9,
+            "vote_count": 328
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/g01B5oD3j2sIupAQY2Ykm4TIRks.jpg",
+            "genre_ids": [
+                16,
+                28,
+                35,
+                10751
+            ],
+            "id": 324849,
+            "original_language": "en",
+            "original_title": "The Lego Batman Movie",
+            "overview": "A cooler-than-ever Bruce Wayne must deal with the usual suspects as they plan to rule Gotham City, while discovering that he has accidentally adopted a teenage orphan who wishes to become his sidekick.",
+            "popularity": 6.7499,
+            "poster_path": "/snGwr2gag4Fcgx2OGmH9otl6ofW.jpg",
+            "release_date": "2017-02-08",
+            "title": "The Lego Batman Movie",
+            "video": false,
+            "vote_average": 7.23,
+            "vote_count": 5202
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vP5hmJoc0zbbBElSFKw5PsgqTNV.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 20152,
+            "original_language": "is",
+            "original_title": "Englar alheimsins",
+            "overview": "The story of an Icelandic man and his slow descent into madness. Along his journey he meets Dagn\u00fd, the initial cause of his breakdown. Other people he meets in the asylum have been committed for various reasons, such as signing cheques for Adolf Hitler and, believing themselves to be writing songs for the Beatles and telepathically transmitting to the band.",
+            "popularity": 6.6689,
+            "poster_path": "/8RViMuKJVmRamRLaO1wl3a5a3EL.jpg",
+            "release_date": "2000-01-01",
+            "title": "Angels of the Universe",
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 30
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5o4iH2N4jX3HmNCBbC6rJqxtWj2.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1222064,
+            "original_language": "en",
+            "original_title": "River of Blood",
+            "overview": "Four kayakers take the wrong river into a jungle inhabited by a tribe of merciless cannibals.",
+            "popularity": 6.5779,
+            "poster_path": "/7lkm4eAvHy1uCs48GEwMxgwNdgd.jpg",
+            "release_date": "2024-08-29",
+            "title": "River of Blood",
+            "video": false,
+            "vote_average": 6.1,
+            "vote_count": 86
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vxvzf0cGtFY2Vpw5ULWumCIW6Ri.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 16,
+            "original_language": "en",
+            "original_title": "Dancer in the Dark",
+            "overview": "A Czech immigrant in 1960s America escapes into musicals while working long hours in poverty. Struggling with hereditary blindness, she is determined to secure her son\u2019s future and will sacrifice everything to ensure he receives the operation that could spare him from her fate.",
+            "popularity": 6.4945,
+            "poster_path": "/pWzOfTJRZHPNO1VNrMnNFqRcJwg.jpg",
+            "release_date": "2000-09-01",
+            "title": "Dancer in the Dark",
+            "video": false,
+            "vote_average": 7.868,
+            "vote_count": 1888
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/r3xsFBD1VTUusk393bBc7SsDUJe.jpg",
+            "genre_ids": [
+                80,
+                18,
+                53
+            ],
+            "id": 553,
+            "original_language": "en",
+            "original_title": "Dogville",
+            "overview": "A woman on the run from the mob is reluctantly accepted in a small Colorado community in exchange for labor, but when a search visits the town, she learns that their support has a price.",
+            "popularity": 6.2739,
+            "poster_path": "/lraVawavIXh5geMlVjpzCw9TGwR.jpg",
+            "release_date": "2003-05-21",
+            "title": "Dogville",
+            "video": false,
+            "vote_average": 7.763,
+            "vote_count": 2542
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4ApgaV7wB3kfvxORnip0J7TNbvI.jpg",
+            "genre_ids": [
+                18,
+                27,
+                53
+            ],
+            "id": 17609,
+            "original_language": "en",
+            "original_title": "Antichrist",
+            "overview": "A grieving couple retreats to their cabin 'Eden' in the woods, hoping to repair their broken hearts and troubled marriage. But nature takes its course and things go from bad to worse.",
+            "popularity": 6.183,
+            "poster_path": "/ge7zbYvpfsDP3luKi0iSpzOgncM.jpg",
+            "release_date": "2009-05-20",
+            "title": "Antichrist",
+            "video": false,
+            "vote_average": 6.633,
+            "vote_count": 2691
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5UTOmyAIe7icGgjc5ETOZNMITmj.jpg",
+            "genre_ids": [
+                12,
+                18,
+                28,
+                14
+            ],
+            "id": 37861,
+            "original_language": "en",
+            "original_title": "Valhalla Rising",
+            "overview": "Scandinavia, 1,000 AD. For years, One Eye, a mute warrior of supernatural strength, has been held prisoner by the Norse chieftain Barde. Aided by Are, a boy slave, One Eye slays his captor and together he and Are escape, beginning a journey into the heart of darkness. On their flight, One Eye and Are board a Viking vessel, but the ship is soon engulfed by an endless fog that clears only as the crew sights an unknown land. As the new world reveals its secrets and the Vikings confront their terrible and bloody fate, One Eye discovers his true self.",
+            "popularity": 6.1028,
+            "poster_path": "/7LBMcAx6XHwEduIsBYipvUke9n.jpg",
+            "release_date": "2009-09-04",
+            "title": "Valhalla Rising",
+            "video": false,
+            "vote_average": 6.1,
+            "vote_count": 1255
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iPALrRYl93S3M1fTjufqXGKuMG7.jpg",
+            "genre_ids": [
+                35,
+                12,
+                10751
+            ],
+            "id": 198436,
+            "original_language": "da",
+            "original_title": "Antboy",
+            "overview": "12-year-old Pelle accidentally gets bitten by an ant and develops unimaginable superpowers. With help from his friend, comic book nerd Wilhelm, Pelle creates a secret identity as the superhero Antboy. Slowly things start to happen in the surburban community, and when a scary and crazy supervillain, Flea, enters the scene, Antboy must step up to the challenge.  The first Danish superhero-movie. Based on the books by Kenneth B\u00f8gh Andersen.",
+            "popularity": 5.9901,
+            "poster_path": "/kbYXm4j8S8AfLSnvA88uf7WpcWz.jpg",
+            "release_date": "2013-09-07",
+            "title": "Antboy",
+            "video": false,
+            "vote_average": 5.7,
+            "vote_count": 145
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7zN7m5jEyrNxFYm2EbQJAZwAG5i.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 103663,
+            "original_language": "da",
+            "original_title": "Jagten",
+            "overview": "A teacher lives a lonely life, all the while struggling over his son\u2019s custody. His life slowly gets better as he finds love and receives good news from his son, but his new luck is about to be brutally shattered by an innocent little lie.",
+            "popularity": 5.7525,
+            "poster_path": "/jkixsXzRh28q3PCqFoWcf7unghT.jpg",
+            "release_date": "2012-06-13",
+            "title": "The Hunt",
+            "video": false,
+            "vote_average": 8.096,
+            "vote_count": 4467
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qzrS5ShZZPsPdhM5ZbcQKG7fwFo.jpg",
+            "genre_ids": [
+                18,
+                878
+            ],
+            "id": 62215,
+            "original_language": "en",
+            "original_title": "Melancholia",
+            "overview": "Two sisters find their already strained relationship challenged as a mysterious new planet threatens to collide with Earth.",
+            "popularity": 5.6893,
+            "poster_path": "/fMneszMiQuTKY8JUXrGGB5vwqJf.jpg",
+            "release_date": "2011-05-26",
+            "title": "Melancholia",
+            "video": false,
+            "vote_average": 7.17,
+            "vote_count": 3639
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yYQL1KGwSbRstv5x7OJ3uJk6gvd.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 301365,
+            "original_language": "en",
+            "original_title": "The Neon Demon",
+            "overview": "When aspiring model Jesse moves to Los Angeles, her youth and vitality are devoured by a group of beauty-obsessed women who will take any means necessary to get what she has.",
+            "popularity": 5.4178,
+            "poster_path": "/d93h9dHIez9zRg4ooG6o1ZiQ776.jpg",
+            "release_date": "2016-05-31",
+            "title": "The Neon Demon",
+            "video": false,
+            "vote_average": 6.509,
+            "vote_count": 3814
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pPXH4zgDEymaQ7Y1kBdmvhWRMm5.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 329714,
+            "original_language": "da",
+            "original_title": "Tordenskjold & Kold",
+            "overview": "Set in the year 1720, the story is about what happens to 29-year-old Tordenskiold when the Great Northern War ends and he doesn't know what to do with the rest of his life. His trusted valet persuades him to go on a European \u2018road trip\u2019 to search for a bride.",
+            "popularity": 5.3777,
+            "poster_path": "/3pMFa1bGtNfIwmOMeivV6Wh0zJ5.jpg",
+            "release_date": "2016-01-28",
+            "title": "Satisfaction 1720",
+            "video": false,
+            "vote_average": 6.1,
+            "vote_count": 16
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nY2faCdUVHzuH6FmDI6QsAURE68.jpg",
+            "genre_ids": [
+                18,
+                10749
+            ],
+            "id": 145,
+            "original_language": "da",
+            "original_title": "Breaking the Waves",
+            "overview": "In a small, conservative Scottish village, an oilman is paralyzed in an accident. His wife, who prayed for his return, feels guilty; even more, when he urges her to have sex with another.",
+            "popularity": 5.2977,
+            "poster_path": "/dQWMcdHXUOSHtr7ypOCa5T79JMS.jpg",
+            "release_date": "1996-07-05",
+            "title": "Breaking the Waves",
+            "video": false,
+            "vote_average": 7.499,
+            "vote_count": 1053
+        }
+    ],
+    "total_pages": 363,
+    "total_results": 7258
+}
